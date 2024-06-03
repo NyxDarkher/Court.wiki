@@ -1,11 +1,11 @@
 
 Welcome to the Court wiki!
 
-## Tribunal do Reino K151
+# Tribunal do Reino K151
 
 * [Active Judges of Kingdom 151](https://github.com/NyxDarkher/Court/wiki/Active-Judges-K151)
 
-Code of Conduct for Tribunal Judges
+# Code of Conduct for Tribunal Judges
 
 Introduction
 
