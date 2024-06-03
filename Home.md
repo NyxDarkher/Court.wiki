@@ -1,7 +1,7 @@
 
 Welcome to the Court wiki!
 
-# Tribunal do Reino K151
+# Kingdom Court K151
 
 * [Active Judges of Kingdom 151](https://github.com/NyxDarkher/Court/wiki/Active-Judges-K151)
 
