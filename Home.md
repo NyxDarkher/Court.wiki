@@ -1,4 +1,3 @@
-Welcome to the Court wiki!
 
 Welcome to the Court wiki!
 
