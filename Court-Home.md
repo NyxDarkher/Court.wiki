@@ -58,4 +58,6 @@ Accountability: Judges are responsible for their decisions and must be prepared 
 Continuous Supervision: The Tribunal leadership will continuously supervise the conduct of judges, providing feedback and guidance as necessary.
 Conclusion
 
+______________________________________________
+
 By adhering to these rules of conduct, Tribunal judges will help maintain the trust and respect of the community, ensuring that justice is administered fairly and efficiently. We appreciate your commitment to integrity and justice in our Kingdom.
