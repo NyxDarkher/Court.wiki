@@ -73,3 +73,7 @@ ______________________________________________
 ## Conclusion
 
 By adhering to these rules of conduct, Tribunal judges will help maintain the trust and respect of the community, ensuring that justice is administered fairly and efficiently. We appreciate your commitment to integrity and justice in our Kingdom.
+
+______________________________________________
+
+## Compensation Table 2nd Edition: 
