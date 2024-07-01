@@ -76,4 +76,4 @@ By adhering to these rules of conduct, Tribunal judges will help maintain the tr
 
 ______________________________________________
 
-## Compensation Table 2nd Edition: 
+## [Compensation Table 2nd Edition](https://docs.google.com/spreadsheets/d/1ITXOJYylC20_FN-NHGibnQtvTu0Yexpe/edit?usp=drive_link)
