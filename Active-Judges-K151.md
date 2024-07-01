@@ -4,15 +4,15 @@ Welcome to the official page of the Active Judges of Kingdom 151. Here, you will
 
 Our Active Judges:
 
-* [TJG] Macage
-* [SEY] Nyx Darkher
-* [TWD] Melina RedHair
-* [TBN] Bifur
+* [TJG] Macage (Court Administrator)
+* [SEY] Nyx Darkher (Court Administrator)
+* [TBN] Bifur (Court Administrator)
+* [TJG] Cupido Watcher
 * [gol] Monteira
 * [TJG] Aphrodite
-* [TJG] Cupido Watcher
 * [SUN] Dragoness
 * [300] Rabur
+* [TWD] Melina RedHair
 
 The judges of Kingdom 151 are selected for their integrity, impartiality, and dedication to our community. They are committed to maintaining a fair and harmonious environment for all players. If you need assistance from a judge, do not hesitate to reach out.
 
