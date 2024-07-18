@@ -5,7 +5,7 @@ Welcome to the official page of the Active Judges of Kingdom 151. Here, you will
 Our Active Judges:
 
 * [SKY] Macage (Court Administrator)
-* [SEY] Nyx Darkher (Court Administrator)
+* [SEY] Nyx Darkhër (Court Administrator)
 * [TBN] Bifur (Court Administrator)
 * [GOD] Monteira
 * [TJG] Aphrodite
