@@ -76,5 +76,7 @@ By adhering to these rules of conduct, Tribunal judges will help maintain the tr
 
 ______________________________________________
 
-## [Compensation Table 3nd Edition](https://drive.google.com/drive/folders/1a1qbAm47eIW7F9_EsB5mKlFhix7eVmq1?usp=drive_link)
+## For Judges
+
 Exclusive use for Judges of K151: Open the link and download the file. If you encounter any usage issues, please inform an administrator of the Tribunal as soon as possible.
+[Compensation Table 3nd Edition](https://drive.google.com/drive/folders/1a1qbAm47eIW7F9_EsB5mKlFhix7eVmq1?usp=drive_link)
