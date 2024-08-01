@@ -26,7 +26,6 @@ As judges of the Tribunal, you play a vital role in maintaining justice and orde
 
 * Honesty: Judges must be honest in their interactions and reports, without omitting or distorting information.
 
-______________________________________________
 
 ### 3. Competence and Diligence
 
@@ -34,7 +33,6 @@ ______________________________________________
 
 * Readiness: Judges must respond promptly to all requests and cases, ensuring that issues are resolved efficiently and timely.
 
-______________________________________________
 
 ### 4. Confidentiality
 
@@ -42,7 +40,6 @@ ______________________________________________
 
 * Discretion: Judges must maintain discretion in all their deliberations and internal discussions, ensuring that no sensitive details are inappropriately exposed.
 
-______________________________________________
 
 ### 5. Respect and Professionalism
 
@@ -50,7 +47,6 @@ ______________________________________________
 
 * Professional Communication: All communication, whether within the game or outside of it, must be conducted in a professional and respectful manner.
 
-______________________________________________
 
 ### 6. Conflicts of Interest
 
@@ -58,7 +54,6 @@ ______________________________________________
 
 * Recusal from Cases: In the event of a conflict of interest, judges must recuse themselves from the case and immediately inform the Tribunal leadership so that another judge can be assigned.
 
-______________________________________________
 
 ### 7. Accountability and Oversight
 
@@ -66,7 +61,6 @@ ______________________________________________
 
 * Continuous Supervision: The Tribunal leadership will continuously supervise the conduct of judges, providing feedback and guidance as necessary.
 
-______________________________________________
 
 ## Conclusion
 
@@ -77,4 +71,4 @@ ______________________________________________
 ## For Judges
 
 Exclusive use for Judges of K151: Click on the link, then on the file name, and then on "View raw" to download the file. If you encounter any usage issues, please inform an administrator of the Tribunal as soon as possible.
-[Compensation Table 3nd Edition](https://github.com/NyxDarkher/comp_guide)
+[Compensation Table 2nd Edition](https://github.com/NyxDarkher/comp_guide)
