@@ -12,7 +12,6 @@ Welcome to the Court wiki!
 ## Introduction
 
 As judges of the Tribunal, you play a vital role in maintaining justice and order in the Kingdom. It is essential that all judges follow a clear set of guidelines to ensure impartiality, integrity, and transparency in all their decisions. This document establishes the code of conduct that all judges must observe.
-______________________________________________
 
 ### 1. Impartiality and Neutrality
 
@@ -20,7 +19,6 @@ ______________________________________________
 
 * Equal Treatment: All parties involved must be treated equitably, regardless of their position, level, or affiliations within the game.
 
-______________________________________________
 
 ### 2. Integrity and Honesty
 
