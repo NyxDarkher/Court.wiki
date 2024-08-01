@@ -8,10 +8,10 @@ Our Active Judges:
 * [SEY] Nyx Darkhër (Court Administrator)
 * [TBN] Bifur (Court Administrator)
 * [GOD] Monteira
-* [TJG] Aphrodite
-* [SUN] Dragoness
 * [300] Rabur
-* [TJG] Melina RedHair
+* [SUN] Dragoness
+* [TJG] Aphrodite
+* [GOD] Melina RedHair
 
 The judges of Kingdom 151 are selected for their integrity, impartiality, and dedication to our community. They are committed to maintaining a fair and harmonious environment for all players. If you need assistance from a judge, do not hesitate to reach out.
 
