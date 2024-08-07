@@ -71,4 +71,4 @@ ______________________________________________
 ## For Judges
 
 Exclusive use for Judges of K151: Click on the link, then on the file name, and then on "View raw" to download the file. If you encounter any usage issues, please inform an administrator of the Tribunal as soon as possible.
-[Compensation Table 2nd Edition](https://github.com/NyxDarkher/comp_guide)
+[Compensation Table 2nd Edition](https://drive.google.com/drive/folders/1a1qbAm47eIW7F9_EsB5mKlFhix7eVmq1?usp=drive_link)
