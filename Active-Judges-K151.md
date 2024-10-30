@@ -5,6 +5,7 @@ Welcome to the official page of the Active Judges of Kingdom 151. Here, you will
 Our Active Judges:
 
 * [GOD] Nyx Darkhër (Court Administrator)
+* [SKY] Macage (Court Administrator)
 * [SUN] Dragoness (Court Administrator)
 * [LGN] Shadow
 
