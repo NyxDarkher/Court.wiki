@@ -7,7 +7,7 @@ Our Active Judges:
 * [GOD] Nyx Darkhër (Court Administrator)
 * [SKY] Macage (Court Administrator)
 * [SUN] Dragoness (Court Administrator)
-* [LGN] Shadow
+
 
 The judges of Kingdom 151 are selected for their integrity, impartiality, and dedication to our community. They are committed to maintaining a fair and harmonious environment for all players. If you need assistance from a judge, do not hesitate to reach out.
 
