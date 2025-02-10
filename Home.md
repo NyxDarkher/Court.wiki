@@ -3,7 +3,7 @@ Welcome to the Court wiki!
 
 # Kingdom Court K151
 
-* [Welcome to the Total Battle Kingdom 151 Wiki!](https://github.com/gamer646/tb-k151/wiki/)
+* [Welcome to the Total Battle Kingdom 151 Wiki!](https://github.com/NyxDarkher/K151ROE/wiki)
 * [Latest Official Edition of ROE](https://github.com/NyxDarkher/K151ROE/wiki/K151-Rules-of-Engagement-(RoE))
 * [Active Judges of Kingdom 151](https://github.com/NyxDarkher/Court/wiki/Active-Judges-K151)
 
